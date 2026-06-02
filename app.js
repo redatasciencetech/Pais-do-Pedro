@@ -1,28 +1,28 @@
-// BANCO DE DADOS PADRÃO PARA OS OUTROS TRÊS MODOS
+// BANCO DE DADOS PADRÃO ATUALIZADO COM OS NOVOS NOMES DE ARQUIVO
 const bancoDesafios = {
     clique: [
-        { perguntaTexto: "Onde está a Maçã?", perguntaAudio: "audios/pai-01.ogg", fotoGuia: "imagens/pai.png", correta: "🍎", opcoes: ["🍎", "🍌", "🍇", "🍊"] },
-        { perguntaTexto: "Qual é a cor Vermelha?", perguntaAudio: "audios/pai-02.ogg", fotoGuia: "imagens/pai.png", correta: "🔴", opcoes: ["🔴", "🟢", "🔵", "🟡"] },
-        { perguntaTexto: "Mostra o Número 3!", perguntaAudio: "audios/pai-03.ogg", fotoGuia: "imagens/pai.png", correta: "3️⃣", opcoes: ["1️⃣", "2️⃣", "3️⃣", "4️⃣"] },
-        { perguntaTexto: "Cadê o Carro?", perguntaAudio: "audios/pai-04.ogg", fotoGuia: "imagens/pai.png", correta: "🚗", opcoes: ["✈️", "🚗", "🚢", "🚲"] },
-        { perguntaTexto: "Qual letra é o A?", perguntaAudio: "audios/pai-05.ogg", fotoGuia: "imagens/pai.png", correta: "A", opcoes: ["A", "B", "C", "D"] },
-        { perguntaTexto: "Onde está o Número 1?", perguntaAudio: "audios/mae-16.ogg", fotoGuia: "imagens/mae.jpeg", correta: "1️⃣", opcoes: ["1️⃣", "4️⃣", "7️⃣", "9️⃣"] },
-        { perguntaTexto: "Qual é a cor Verde?", perguntaAudio: "audios/mae-17.ogg", fotoGuia: "imagens/mae.jpeg", correta: "🟢", opcoes: ["🔴", "🟢", "🔵", "🟡"] },
-        { perguntaTexto: "Cadê a Laranja?", perguntaAudio: "audios/mae-18.ogg", fotoGuia: "imagens/mae.jpeg", correta: "🍊", opcoes: ["🍎", "🍌", "🍇", "🍊"] }
+        { perguntaTexto: "Onde está a Maçã?", perguntaAudio: "audios/pai-pergunta-01.ogg", fotoGuia: "imagens/pai.png", correta: "🍎", opcoes: ["🍎", "🍌", "🍇", "🍊"] },
+        { perguntaTexto: "Qual é a cor Vermelha?", perguntaAudio: "audios/pai-pergunta-02.ogg", fotoGuia: "imagens/pai.png", correta: "🔴", opcoes: ["🔴", "🟢", "🔵", "🟡"] },
+        { perguntaTexto: "Mostra o Número 3!", perguntaAudio: "audios/pai-pergunta-03.ogg", fotoGuia: "imagens/pai.png", correta: "3️⃣", opcoes: ["1️⃣", "2️⃣", "3️⃣", "4️⃣"] },
+        { perguntaTexto: "Cadê o Carro?", perguntaAudio: "audios/pai-pergunta-04.ogg", fotoGuia: "imagens/pai.png", correta: "🚗", opcoes: ["✈️", "🚗", "🚢", "🚲"] },
+        { perguntaTexto: "Qual letra é o A?", perguntaAudio: "audios/pai-pergunta-05.ogg", fotoGuia: "imagens/pai.png", correta: "A", opcoes: ["A", "B", "C", "D"] },
+        { perguntaTexto: "Onde está o Número 1?", perguntaAudio: "audios/mae-pergunta-16.ogg", fotoGuia: "imagens/mae.jpeg", correta: "1️⃣", opcoes: ["1️⃣", "4️⃣", "7️⃣", "9️⃣"] },
+        { perguntaTexto: "Qual é a cor Verde?", perguntaAudio: "audios/mae-pergunta-17.ogg", fotoGuia: "imagens/mae.jpeg", correta: "🟢", opcoes: ["🔴", "🟢", "🔵", "🟡"] },
+        { perguntaTexto: "Cadê a Laranja?", perguntaAudio: "audios/mae-pergunta-18.ogg", fotoGuia: "imagens/mae.jpeg", correta: "🍊", opcoes: ["🍎", "🍌", "🍇", "🍊"] }
     ],
     arrastar: [
-        { perguntaTexto: "Carro na Garagem!", perguntaAudio: "audios/pai-15.ogg", fotoGuia: "imagens/pai.png", itemDrag: "🚗", itemDrop: "🏠" },
-        { perguntaTexto: "Avião no Céu!", perguntaAudio: "audios/pai-10.ogg", fotoGuia: "imagens/pai.png", itemDrag: "✈️", itemDrop: "☁️" },
-        { perguntaTexto: "Peixinho no Aquário!", perguntaAudio: "audios/pai-12.ogg", fotoGuia: "imagens/pai.png", itemDrag: "🐟", itemDrop: "🧼" },
-        { perguntaTexto: "Fruta na Cesta!", perguntaAudio: "audios/mae-30.ogg", fotoGuia: "imagens/mae.jpeg", itemDrag: "🍎", itemDrop: "🧺" },
-        { perguntaTexto: "Abelha na Flor!", perguntaAudio: "audios/mae-21.ogg", fotoGuia: "imagens/mae.jpeg", itemDrag: "🐝", itemDrop: "🌻" },
-        { perguntaTexto: "Macaco no Galho!", perguntaAudio: "audios/mae-26.ogg", fotoGuia: "imagens/mae.jpeg", itemDrag: "🐒", itemDrop: "🌳" }
+        { perguntaTexto: "Carro na Garagem!", perguntaAudio: "audios/pai-pergunta-15.ogg", fotoGuia: "imagens/pai.png", itemDrag: "🚗", itemDrop: "🏠" },
+        { perguntaTexto: "Avião no Céu!", perguntaAudio: "audios/pai-pergunta-10.ogg", fotoGuia: "imagens/pai.png", itemDrag: "✈️", itemDrop: "☁️" },
+        { perguntaTexto: "Peixinho no Aquário!", perguntaAudio: "audios/pai-pergunta-12.ogg", fotoGuia: "imagens/pai.png", itemDrag: "🐟", itemDrop: "🧼" },
+        { perguntaTexto: "Fruta na Cesta!", perguntaAudio: "audios/mae-pergunta-30.ogg", fotoGuia: "imagens/mae.jpeg", itemDrag: "🍎", itemDrop: "🧺" },
+        { perguntaTexto: "Abelha na Flor!", perguntaAudio: "audios/mae-pergunta-21.ogg", fotoGuia: "imagens/mae.jpeg", itemDrag: "🐝", itemDrop: "🌻" },
+        { perguntaTexto: "Macaco no Galho!", perguntaAudio: "audios/mae-pergunta-26.ogg", fotoGuia: "imagens/mae.jpeg", itemDrag: "🐒", itemDrop: "🌳" }
     ],
     memoria: [
-        { perguntaTexto: "Ache os pares das frutas!", perguntaAudio: "audios/pai-14.ogg", fotoGuia: "imagens/pai.png", itens: ["🍎", "🍌", "🍇", "🍊", "🍉"] },
-        { perguntaTexto: "Ache as cores iguais!", perguntaAudio: "audios/pai-07.ogg", fotoGuia: "imagens/pai.png", itens: ["🔴", "🔵", "🟢", "🟡", "🟣"] },
-        { perguntaTexto: "Combine os transportes!", perguntaAudio: "audios/mae-19.ogg", fotoGuia: "imagens/mae.jpeg", itens: ["🚗", "✈️", "🚢", "🚂", "🚲"] },
-        { perguntaTexto: "Encontre os números!", perguntaAudio: "audios/mae-23.ogg", fotoGuia: "imagens/mae.jpeg", itens: ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣"] }
+        { perguntaTexto: "Ache os pares das frutas!", perguntaAudio: "audios/pai-pergunta-14.ogg", fotoGuia: "imagens/pai.png", itens: ["🍎", "🍌", "🍇", "🍊", "🍉"] },
+        { perguntaTexto: "Ache as cores iguais!", perguntaAudio: "audios/pai-pergunta-07.ogg", fotoGuia: "imagens/pai.png", itens: ["🔴", "🔵", "🟢", "🟡", "🟣"] },
+        { perguntaTexto: "Combine os transportes!", perguntaAudio: "audios/mae-pergunta-19.ogg", fotoGuia: "imagens/mae.jpeg", itens: ["🚗", "✈️", "🚢", "🚂", "🚲"] },
+        { perguntaTexto: "Encontre os números!", perguntaAudio: "audios/mae-pergunta-23.ogg", fotoGuia: "imagens/mae.jpeg", itens: ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣"] }
     ]
 };
 
@@ -49,37 +49,33 @@ function selecionarModo(modo) {
     document.getElementById("tela-menu").style.display = "none";
     document.getElementById("tela-jogo").style.display = "block";
     
-    // SISTEMA PODEROSO E DINÂMICO DO JOGO DA ORDEM
     if (modo === "ordem") {
         const minInput = parseInt(document.getElementById("num-min").value);
         const maxInput = parseInt(document.getElementById("num-max").value);
         
-        // Garante limites numéricos seguros para exibição na tela
         const vMin = Math.max(0, isNaN(minInput) ? 0 : minInput);
         const vMax = Math.max(vMin + 1, isNaN(maxInput) ? 31 : maxInput);
 
-        // Gera o array numérico customizado pelos pais em tempo de execução
         let sequenciaNumericaCustom = [];
         for (let i = vMin; i <= vMax; i++) {
             sequenciaNumericaCustom.push(String(i));
         }
 
-        // Monta a nova rota estrita contendo apenas o Alfabeto Completo e os Números dos Pais
         sequenciaAtual = [
             { 
                 perguntaTexto: "Coloque o Alfabeto Completo na ordem!", 
-                perguntaAudio: "audios/pai-ordem-alfabeto.ogg", 
-                fotoGuia: "imagens/pai.png", 
+                perguntaAudio: "audios/mae-ordem-alfabeto.ogg", 
+                fotoGuia: "imagens/mae.jpeg", 
                 final: ["A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y","Z"] 
             },
             { 
                 perguntaTexto: `Organize os números do ${vMin} até o ${vMax}!`, 
-                perguntaAudio: "audios/mae-ordem-numeros.ogg", 
-                fotoGuia: "imagens/mae.jpeg", 
+                perguntaAudio: "audios/pai-ordem-numeros.ogg", 
+                fotoGuia: "imagens/pai.png", 
                 final: sequenciaNumericaCustom 
             }
         ];
-        emba(sequenciaAtual); // Sorteia qual dos dois vem primeiro
+        emba(sequenciaAtual); 
     } else {
         sequenciaAtual = [...bancoDesafios[modo]];
         emba(sequenciaAtual);
@@ -104,16 +100,36 @@ function tocarAudioPergunta(caminhoAudio) {
     audioPergunta = new Audio();
     audioPergunta.src = caminhoAudio;
     audioPergunta.load();
-    audioPergunta.play().catch(e => console.log("Áudio retido."));
+    audioPergunta.play().catch(e => console.log("Áudio retido pelo navegador."));
 }
 
 function tocarFeedbackAudio(tipo, aoTerminar) {
     if (audioPergunta) audioPergunta.pause(); 
+
     let locutor = desafioAtual.fotoGuia.includes("pai") ? "pai" : "mae";
     let caminho = `audios/${locutor}-${tipo}.ogg`;
     let audioFeedback = new Audio(caminho);
+
     if (aoTerminar) audioFeedback.onended = aoTerminar; 
-    audioFeedback.play().catch(e => { if (aoTerminar) setTimeout(aoTerminar, 2000); });
+    audioFeedback.play().catch(e => {
+        console.log("Áudio não encontrado ou bloqueado: " + caminho);
+        if (aoTerminar) setTimeout(aoTerminar, 1500); 
+    });
+}
+
+function tocarSomElementoIndividual(simbolo, aoTerminar) {
+    if (audioPergunta) audioPergunta.pause();
+
+    let locutor = desafioAtual.fotoGuia.includes("pai") ? "pai" : "mae";
+    let nomeArquivo = simbolo.toLowerCase();
+    let caminho = `audios/${locutor}-${nomeArquivo}.ogg`;
+    let audioElem = new Audio(caminho);
+
+    if (aoTerminar) audioElem.onended = aoTerminar;
+    audioElem.play().catch(e => {
+        console.log("Voz do caractere individual não encontrada: " + caminho);
+        if (aoTerminar) aoTerminar(); 
+    });
 }
 
 function carregarDesafioSequencial() {
@@ -134,7 +150,7 @@ function carregarDesafioSequencial() {
         document.getElementById("container-clique").style.display = "grid";
         const botoes = document.querySelectorAll(".btn-opcao");
         desafioAtual.opcoes.forEach((opcao, i) => {
-            botoes[i].textContent = opacity = opcao;
+            botoes[i].textContent = opcao;
             botoes[i].style.backgroundColor = "#f8fafc";
         });
     } 
@@ -309,14 +325,13 @@ function clicarCartaMemoria(carta) {
     }
 }
 
-// MODO 4: JOGO DA ORDEM (MECÂNICA ESTRITA REFORMULADA PARA LINHAS DE 9 BLOCOS)
+// MODO 4: JOGO DA ORDEM
 function inicializarJogoOrdem() {
     const tabuleiro = document.getElementById("ordem-tabuleiro");
     const pecasContainer = document.getElementById("ordem-pecas");
     tabuleiro.innerHTML = "";
     pecasContainer.innerHTML = "";
     
-    // Cria os slots base no tabuleiro (as linhas com 9 blocos vão se formar sozinhas graças ao CSS Grid)
     desafioAtual.final.forEach((simbolo) => {
         const slot = document.createElement("div");
         slot.classList.add("slot-ordem");
@@ -324,11 +339,9 @@ function inicializarJogoOrdem() {
         tabuleiro.appendChild(slot);
     });
 
-    // Sorteia a ordem das pecinhas laranjas de baixo
     let pecasMisturadas = [...desafioAtual.final];
     emba(pecasMisturadas);
     
-    // Variável interna para rastrear estritamente qual índice da sequência deve ser clicado agora
     let proximoIndexEsperado = 0;
 
     pecasMisturadas.forEach((simbolo) => {
@@ -340,28 +353,33 @@ function inicializarJogoOrdem() {
         peca.onclick = () => {
             if (respondendo) return;
             
-            // VALIDAÇÃO ESTRITA: O bloco clicado deve ser o próximo elemento real do vetor desafioAtual.final
             if (simbolo === desafioAtual.final[proximoIndexEsperado]) {
-                // Posiciona a peça exatamente no slot correto correspondente ao índice
                 const slotDestino = tabuleiro.children[proximoIndexEsperado];
                 slotDestino.appendChild(peca);
-                peca.onclick = null; // Inutiliza cliques futuros na peça encaixada
-                proximoIndexEsperado++; // Avança o ponteiro da verificação
+                peca.onclick = null; 
+                proximoIndexEsperado++; 
                 
-                // Verifica se toda a cadeia foi montada
                 if (proximoIndexEsperado === desafioAtual.final.length) {
                     respondendo = true;
                     
-                    const msgDiv = document.getElementById("mensagem");
-                    msgDiv.style.color = "#16a34a";
-                    msgDiv.textContent = "🔢 Sequência Perfeita! Parabéns!";
-                    
-                    tocarFeedbackAudio("acerto", () => {
-                        setTimeout(proximoDesafio, 1500);
+                    // 1º: Fala o caractere
+                    tocarSomElementoIndividual(simbolo, () => {
+                        // 2º: Roda comemoração geral
+                        const msgDiv = document.getElementById("mensagem");
+                        msgDiv.style.color = "#16a34a";
+                        msgDiv.textContent = "🔢 Sequência Perfeita! Parabéns!";
+                        
+                        tocarFeedbackAudio("acerto", () => {
+                            setTimeout(proximoDesafio, 1500);
+                        });
+                    });
+                } else {
+                    respondendo = true; 
+                    tocarSomElementoIndividual(simbolo, () => {
+                        respondendo = false; 
                     });
                 }
             } else {
-                // Errou a ordem de inserção na cadeia linear
                 respondendo = true;
                 const msgDiv = document.getElementById("mensagem");
                 msgDiv.style.color = "#dc2626";

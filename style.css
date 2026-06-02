@@ -13,11 +13,11 @@ body {
 
 .card {
     background: white;
-    padding: 30px;
+    padding: 25px;
     border-radius: 24px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.08);
     text-align: center;
-    max-width: 520px;
+    max-width: 480px;
     width: 95%;
     box-sizing: border-box;
 }
@@ -49,7 +49,6 @@ h1 {
 
 .btn-menu:hover { transform: scale(1.01); }
 
-/* Estilização Especial do Painel dos Pais */
 .container-controle-ordem {
     border: 3px dashed #bbf7d0;
     border-radius: 20px;
@@ -237,49 +236,69 @@ h1 {
     color: #854d0e;
 }
 
-/* NOVA CONFIGURAÇÃO DA GRADE: Exatamente 9 colunas compactas para rodar em qualquer tela */
+/* =========================================
+   NOVA ENGENHARIA VISUAL: JOGO DA ORDEM (4 COLUNAS)
+   ========================================= */
 #ordem-tabuleiro, #ordem-pecas {
     display: grid;
-    grid-template-columns: repeat(9, 1fr);
-    gap: 5px;
+    grid-template-columns: repeat(4, 1fr); /* Estritamente 4 colunas por linha */
+    gap: 12px;
     margin: 20px auto;
     width: 100%;
 }
 
+/* Espaços vazios do Tabuleiro (Mais discretos e compactos) */
 #ordem-tabuleiro {
     background: #f1f5f9;
     border: 2px solid #cbd5e1;
-    border-radius: 16px;
-    padding: 8px;
-    min-height: 60px;
+    border-radius: 20px;
+    padding: 14px;
 }
 
 .slot-ordem {
     background: #ffffff;
-    border: 1.5px dashed #94a3b8;
-    border-radius: 8px;
-    height: 44px;
+    border: 2px dashed #94a3b8;
+    border-radius: 14px;
+    height: 55px; /* Altura menor para o alvo */
     display: flex;
     align-items: center;
     justify-content: center;
     box-sizing: border-box;
 }
 
+/* Peças de Escolha (GIGANTES, ALTAS E FÁCEIS DE CLICAR) */
 .peca-ordem {
     background: #ffedd5;
-    border: 2px solid #f97316;
-    border-radius: 8px;
-    font-size: 16px; /* Tamanho reduzido para não estourar os limites das 9 colunas */
+    border: 3px solid #f97316;
+    border-radius: 16px;
+    font-size: 28px; /* Texto imenso e nítido */
     font-weight: bold;
     color: #c2410c;
-    height: 44px;
+    height: 72px; /* Muito maior que o slot para dar destaque de botão! */
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
-    cursor: pointer;
     box-sizing: border-box;
-    transition: background-color 0.1s;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #ea580c; /* Efeito 3D de bloco de brinquedo real */
+    transition: transform 0.05s, box-shadow 0.05s;
+}
+
+.peca-ordem:active {
+    transform: translateY(4px); /* Afunda sutilmente ao toque */
+    box-shadow: 0 2px 0 #ea580c;
+}
+
+/* Ajuste fino: Quando a peça entra no slot, ela perde o efeito 3D para assentar perfeitamente */
+.slot-ordem .peca-ordem {
+    height: 100%;
+    font-size: 22px;
+    border: 2px solid #f97316;
+    border-radius: 12px;
+    box-shadow: none;
+    transform: none;
+    background: #fff7ed;
 }
 
 #mensagem {

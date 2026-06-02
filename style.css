@@ -1,0 +1,317 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0fdf4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    text-align: center;
+    max-width: 520px;
+    width: 95%;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: #15803d;
+    margin-bottom: 25px;
+}
+
+.menu-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn-menu {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px;
+    background-color: #22c55e;
+    color: white;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(34, 197, 94, 0.3);
+    transition: transform 0.2s;
+    width: 100%;
+}
+
+.btn-menu:hover { transform: scale(1.01); }
+
+/* Estilização Especial do Painel dos Pais */
+.container-controle-ordem {
+    border: 3px dashed #bbf7d0;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: #f8fafc;
+}
+
+.btn-ordem-principal {
+    background-color: #0284c7 !important;
+    box-shadow: 0 4px 10px rgba(2, 132, 199, 0.3) !important;
+}
+
+.painel-pais {
+    margin-top: 12px;
+    padding: 8px;
+    background: #f1f5f9;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.titulo-pais {
+    font-size: 14px;
+    font-weight: bold;
+    color: #475569;
+}
+
+.inputs-pais {
+    display: flex;
+    gap: 15px;
+    font-size: 15px;
+    color: #1e293b;
+    font-weight: bold;
+}
+
+.inputs-pais input {
+    width: 55px;
+    padding: 4px;
+    border: 2px solid #cbd5e1;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.btn-voltar {
+    background: #e2e8f0;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #475569;
+    float: left;
+    margin-bottom: 15px;
+}
+
+.narrador-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 40px;
+    margin-bottom: 25px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.avatar {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    border: 4px solid #22c55e;
+    object-fit: cover;
+}
+
+.balao-fala {
+    position: relative;
+    background: #e0f2fe;
+    border-radius: 16px;
+    padding: 12px 18px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #0369a1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.balao-fala::after {
+    content: '';
+    position: absolute;
+    left: -12px;
+    top: 30px;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-right: 12px solid #e0f2fe;
+}
+
+.opcoes-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.btn-opcao {
+    font-size: 50px;
+    padding: 20px;
+    border: 3px solid #e2e8f0;
+    border-radius: 20px;
+    background-color: #f8fafc;
+    cursor: pointer;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.area-drag-drop {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    min-height: 150px;
+}
+
+#drag-item { touch-action: none; z-index: 10; }
+
+#drop-zone {
+    border: 4px dashed #cbd5e1;
+    border-radius: 24px;
+    width: 100px;
+    height: 100px;
+    font-size: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8fafc;
+}
+
+.memoria-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.carta-memoria {
+    height: 80px;
+    font-size: 40px;
+    background: #3b82f6;
+    color: transparent;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: none;
+}
+
+.carta-memoria.virada {
+    background: #e2e8f0;
+    color: initial;
+}
+
+.carta-memoria.pista-ouro {
+    background: #fef08a !important;
+    border: 4px solid #eab308 !important;
+    color: initial;
+    animation: pulsarOuro 1.2s infinite alternate ease-in-out;
+}
+
+@keyframes pulsarOuro {
+    0% { box-shadow: 0 0 6px rgba(234, 179, 8, 0.4); transform: scale(1); }
+    100% { box-shadow: 0 0 20px rgba(234, 179, 8, 0.8); transform: scale(1.05); }
+}
+
+#alvo-memoria {
+    font-size: 22px;
+    font-weight: bold;
+    background: #fef08a;
+    padding: 10px;
+    border-radius: 12px;
+    color: #854d0e;
+}
+
+/* NOVA CONFIGURAÇÃO DA GRADE: Exatamente 9 colunas compactas para rodar em qualquer tela */
+#ordem-tabuleiro, #ordem-pecas {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 5px;
+    margin: 20px auto;
+    width: 100%;
+}
+
+#ordem-tabuleiro {
+    background: #f1f5f9;
+    border: 2px solid #cbd5e1;
+    border-radius: 16px;
+    padding: 8px;
+    min-height: 60px;
+}
+
+.slot-ordem {
+    background: #ffffff;
+    border: 1.5px dashed #94a3b8;
+    border-radius: 8px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.peca-ordem {
+    background: #ffedd5;
+    border: 2px solid #f97316;
+    border-radius: 8px;
+    font-size: 16px; /* Tamanho reduzido para não estourar os limites das 9 colunas */
+    font-weight: bold;
+    color: #c2410c;
+    height: 44px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: background-color 0.1s;
+}
+
+#mensagem {
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    height: 30px;
+}
+
+.nav-controles {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    gap: 15px;
+    border-top: 2px solid #f1f5f9;
+    padding-top: 20px;
+}
+
+.btn-nav {
+    background-color: #cbd5e1;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 14px;
+    font-weight: bold;
+    color: #334155;
+    cursor: pointer;
+    flex: 1;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+
+.btn-nav:hover {
+    background-color: #94a3b8;
+    color: white;
+}

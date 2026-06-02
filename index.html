@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Joguinho Educativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TELA 1: MENU INICIAL -->
+    <div id="tela-menu" class="card">
+        <h1>🎮 Escolha o Joguinho</h1>
+        <div class="menu-grid">
+            <button class="btn-menu" onclick="selecionarModo('clique')">🎯 Jogo de Clicar</button>
+            <button class="btn-menu" onclick="selecionarModo('arrastar')">🤝 Jogo de Arrastar</button>
+            <button class="btn-menu" onclick="selecionarModo('memoria')">🧠 Jogo da Memória</button>
+            
+            <!-- Bloco do Jogo da Ordem com Controle de Intervalo -->
+            <div class="container-controle-ordem">
+                <button class="btn-menu btn-ordem-principal" onclick="selecionarModo('ordem')">🔢 Jogo da Ordem</button>
+                <div class="painel-pais">
+                    <span class="titulo-pais">⚙️ Configurar Números:</span>
+                    <div class="inputs-pais">
+                        <label>De: <input type="number" id="num-min" value="0" min="0" max="99"></label>
+                        <label>Até: <input type="number" id="num-max" value="31" min="1" max="99"></label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TELA 2: ÁREA DO JOGO -->
+    <div id="tela-jogo" class="card" style="display: none;">
+        <!-- Botão Voltar ao Menu -->
+        <button class="btn-voltar" onclick="voltarAoMenu()">⬅️ Mudar de Jogo</button>
+
+        <!-- Narrador (Pai/Mãe) -->
+        <div class="narrador-container" onclick="tocarPerguntaNovamente()">
+            <img id="foto-guia" class="avatar" src="imagens/pai.png" alt="Quem fala">
+            <div class="balao-fala">
+                <span id="pergunta-texto">Ouvindo...</span>
+                <span>🔊</span>
+            </div>
+        </div>
+        
+        <!-- MODO 1: CLIQUES -->
+        <div id="container-clique" class="opcoes-grid" style="display: none;">
+            <button class="btn-opcao" onclick="verificarRespostaClique(this)"></button>
+            <button class="btn-opcao" onclick="verificarRespostaClique(this)"></button>
+            <button class="btn-opcao" onclick="verificarRespostaClique(this)"></button>
+            <button class="btn-opcao" onclick="verificarRespostaClique(this)"></button>
+        </div>
+
+        <!-- MODO 2: ARRASTAR -->
+        <div id="container-arrastar" style="display: none;">
+            <div class="area-drag-drop">
+                <div id="drag-item" class="btn-opcao">🚗</div>
+                <div style="font-size: 40px; color: #94a3b8;">➔</div>
+                <div id="drop-zone">🏠</div>
+            </div>
+        </div>
+
+        <!-- MODO 3: MEMÓRIA GUIADO -->
+        <div id="container-memoria" style="display: none;">
+            <div id="alvo-memoria">Encontre o par do: <span id="emoji-alvo">🍎</span></div>
+            <div id="grid-memoria" class="memoria-grid"></div>
+        </div>
+
+        <!-- MODO 4: JOGO DA ORDEM (SUPORTE DINÂMICO RE-ESTRUTURADO) -->
+        <div id="container-ordem" style="display: none;">
+            <div class="ordem-instrucao">Monte a sequência tocando nos blocos na ordem certa!</div>
+            <div id="ordem-tabuleiro"></div>
+            <div id="ordem-pecas"></div>
+        </div>
+
+        <!-- Mensagens de Feedback Temporárias -->
+        <div id="mensagem"></div>
+
+        <!-- CONTROLES DE NAVEGAÇÃO -->
+        <div class="nav-controles">
+            <button class="btn-nav" onclick="desafioAnterior()">Anterior ⏮️</button>
+            <button class="btn-nav" onclick="proximoDesafio()">Próximo ⏭️</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
